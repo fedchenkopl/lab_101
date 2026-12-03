@@ -1,0 +1,40 @@
+﻿<Window x:Class="lab_10.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:lab_10"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <Grid Grid.Row="1" Grid.Column="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <TextBlock Grid.Column="1" Grid.Row="0" Text="Логин:" HorizontalAlignment="Center" VerticalAlignment="Bottom" Width="110" Height="18"/>
+            <TextBox Grid.Column="1" Grid.Row="1" Name="Login_Box" VerticalAlignment="Center" HorizontalAlignment="Center" Width="110" Height="17"/>
+            <TextBlock Grid.Column="1" Grid.Row="2" Text="Пароль:" HorizontalAlignment="Center" VerticalAlignment="Center" Width="110" Height="17"/>
+            <TextBox Grid.Column="1" Grid.Row="3" Name="Pas_Box"  VerticalAlignment="Center" HorizontalAlignment="Center" Width="110" Height="17"/>
+            <Button Grid.Column="1" Grid.Row="4" Content="Войти" Click="Button_reg" Width="110" Height="17"/>
+            <Button Grid.Column="1" Grid.Row="5" Content="Гость" Click="Button_guest" Width="110" Height="17" VerticalAlignment="Top"/>
+        </Grid>
+        <StackPanel Grid.Row="1" Grid.Column="2" >
+           
+        </StackPanel>
+    </Grid>
+</Window>
